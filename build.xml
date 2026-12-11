@@ -12,6 +12,22 @@
 		<delete dir="Resources/Libraries/enshrined" includeemptydirs="true" />
 		<delete dir="Resources/Libraries/doctrine" includeemptydirs="true" />
 		<delete dir="Resources/Libraries/psr" includeemptydirs="true" />
+		<delete dir="Resources/Libraries/tecnickcom/tcpdf/tools" includeemptydirs="true" />
+		<delete includeemptydirs="true">
+			<fileset dir="Resources/Libraries/tecnickcom/tcpdf/fonts">
+				<include name="**" />
+				<exclude name="courier*" />
+				<exclude name="helvetica*" />
+				<exclude name="times*" />
+				<exclude name="symbol*" />
+				<exclude name="zapfdingbats*" />
+				<exclude name="pdfa*" />
+				<exclude name="dejavusans.*" />
+				<exclude name="dejavusansb.*" />
+				<exclude name="dejavusansi.*" />
+				<exclude name="dejavusansbi.*" />
+			</fileset>
+		</delete>
 		<exec command="COMPOSER=composer-ter.json php ~/bin/composer dump-autoload --working-dir ${project.basedir}" checkreturn="true" logoutput="true" />
 	</target>
 
