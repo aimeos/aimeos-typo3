@@ -11,6 +11,7 @@ namespace Aimeos\Aimeos\Controller;
 
 
 use Aimeos\Aimeos\Base;
+use TYPO3\CMS\Core\Utility\ArrayUtility;
 
 
 /**
@@ -22,6 +23,22 @@ abstract class AbstractController
     extends \TYPO3\CMS\Extbase\Mvc\Controller\ActionController
     implements \TYPO3\CMS\Extbase\Mvc\Controller\ControllerInterface
 {
+    /**
+     * Flexform values are editable by backend editors and the DataHandler also stores
+     * fields not defined in the flexform data structure. Therefore, only frontend client
+     * and catalog controller settings are accepted to prevent changing e.g. resources or SQL statements.
+     */
+    private const FLEXFORM_ALLOWED = [
+        'client/html',
+        'client/jsonapi/url',
+        'controller/frontend/catalog',
+    ];
+
+    private const FLEXFORM_DENIED = [
+        'client/html/account/download/maxcount',
+        'client/html/common/cache/force',
+    ];
+
     private static $aimeos;
     private static $context;
     private $contextBE;
@@ -181,6 +198,58 @@ abstract class AbstractController
 
 
     /**
+     * Restricts the plugin settings overwritten by flexform values to the configuration allowed for editors
+     *
+     * @param array $settings Multi-dimensional associative list of TypoScript and flexform settings
+     * @return array TypoScript settings with the allowed flexform settings merged in
+     */
+    protected function restrictSettings(array $settings) : array
+    {
+        if (isset($settings['typo3']['tsconfig'])) {
+            $settings = array_replace_recursive($settings, Base::parseTS((string) $settings['typo3']['tsconfig']));
+        }
+
+        $type = \TYPO3\CMS\Extbase\Configuration\ConfigurationManagerInterface::CONFIGURATION_TYPE_FULL_TYPOSCRIPT;
+        $plugin = 'tx_aimeos_' . strtolower((string) $this->request->getPluginName()) . '.';
+        $setup = $this->configurationManager->getConfiguration($type)['plugin.'] ?? [];
+        $service = \TYPO3\CMS\Core\Utility\GeneralUtility::makeInstance(\TYPO3\CMS\Core\TypoScript\TypoScriptService::class);
+
+        $tsSettings = array_replace_recursive(
+            $service->convertTypoScriptArrayToPlainArray($setup['tx_aimeos.']['settings.'] ?? []),
+            $service->convertTypoScriptArrayToPlainArray($setup[$plugin]['settings.'] ?? [])
+        );
+
+        return array_replace_recursive($tsSettings, $this->filterSettings($settings));
+    }
+
+
+    /**
+     * Returns only the allowed settings without the denied ones
+     *
+     * @param array $settings Multi-dimensional associative list of settings
+     * @return array Filtered settings
+     */
+    protected function filterSettings(array $settings) : array
+    {
+        $result = [];
+
+        foreach (self::FLEXFORM_ALLOWED as $path) {
+            if (ArrayUtility::isValidPath($settings, $path)) {
+                $result = ArrayUtility::setValueByPath($result, $path, ArrayUtility::getValueByPath($settings, $path));
+            }
+        }
+
+        foreach (self::FLEXFORM_DENIED as $path) {
+            if (ArrayUtility::isValidPath($result, $path)) {
+                $result = ArrayUtility::removeByPath($result, $path);
+            }
+        }
+
+        return $result;
+    }
+
+
+    /**
      * Initializes the object before the real action is called.
      */
     protected function initializeAction()
@@ -189,6 +258,10 @@ abstract class AbstractController
 
         $ce = $this->configurationManager->getContentObject();
         $this->ceUid = $ce->data['uid'] ?? null;
+
+        if (!empty($ce->data['pi_flexform'])) {
+            $this->settings = $this->restrictSettings((array) $this->settings);
+        }
 
         // initialize bootstrapping
         self::$aimeos = Base::aimeos();
