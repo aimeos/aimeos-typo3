@@ -52,19 +52,19 @@
 			</trans-unit>
 			<trans-unit id="email.error.page-catalog.invalid" xml:space="preserve">
 				<source>The page ID of the product catalog page is invalid</source>
-				<target>Side-ID'et på produktkatalogsiden er ugyldigt</target>
+				<target>Side-ID&apos;et på produktkatalogsiden er ugyldigt</target>
 			</trans-unit>
 			<trans-unit id="email.error.page-detail.invalid" xml:space="preserve">
 				<source>The page ID of the product detail page is invalid</source>
-				<target>Side-ID'et for produktdetaljesiden er ugyldigt</target>
+				<target>Side-ID&apos;et for produktdetaljesiden er ugyldigt</target>
 			</trans-unit>
 			<trans-unit id="email.error.page-login.invalid" xml:space="preserve">
 				<source>The page ID of the account login page is invalid</source>
-				<target>Side-ID'et på kontoens login-side er ugyldigt</target>
+				<target>Side-ID&apos;et på kontoens login-side er ugyldigt</target>
 			</trans-unit>
 			<trans-unit id="email.error.page-download.invalid" xml:space="preserve">
 				<source>The page ID of the account download page is invalid</source>
-				<target>Side-ID'et på kontodownloadsiden er ugyldigt</target>
+				<target>Side-ID&apos;et på kontodownloadsiden er ugyldigt</target>
 			</trans-unit>
 			<trans-unit id="email.error.site-baseurl.invalid" xml:space="preserve">
 				<source>The web site URL is invalid. Use a URL including the protocol and the domain like &quot;https://aimeos.org/&quot;</source>
@@ -72,7 +72,7 @@
 			</trans-unit>
 			<trans-unit id="email.error.content-baseurl.invalid" xml:space="preserve">
 				<source>The base URL to the product images is invalid. Use a base URL including the protocol and the domain like &quot;https://aimeos.org/uploads/tx_aimeos&quot;</source>
-				<target>Basis-URL'en til produktbillederne er ugyldig. Brug en basis-URL, der inkluderer protokollen og domænet, f.eks. »https://aimeos.org/uploads/tx_aimeos«</target>
+				<target>Basis-URL&apos;en til produktbillederne er ugyldig. Brug en basis-URL, der inkluderer protokollen og domænet, f.eks. »https://aimeos.org/uploads/tx_aimeos«</target>
 			</trans-unit>
 			<trans-unit id="email.label.from-name" xml:space="preserve">
 				<source>Sender name</source>

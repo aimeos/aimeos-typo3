@@ -12,7 +12,7 @@
 			</trans-unit>
 			<trans-unit id="account-download-error.target" xml:space="preserve">
 				<source>Error page if download is prohibited</source>
-				<target>Page d'erreur si le téléchargement est interdit</target>
+				<target>Page d&apos;erreur si le téléchargement est interdit</target>
 			</trans-unit>
 			<trans-unit id="account-favorite.target" xml:space="preserve">
 				<source>Favorite products page</source>
@@ -32,11 +32,11 @@
 			</trans-unit>
 			<trans-unit id="catalog-filter.tree-levels-only" xml:space="preserve">
 				<source>Only display up to these category levels</source>
-				<target>Afficher uniquement jusqu'à ces niveaux de catégories</target>
+				<target>Afficher uniquement jusqu&apos;à ces niveaux de catégories</target>
 			</trans-unit>
 			<trans-unit id="catalog-filter.attribute-types" xml:space="preserve">
 				<source>Displayed attribute types for faceted search</source>
-				<target>Types d'attributs affichés pour la recherche par facettes</target>
+				<target>Types d&apos;attributs affichés pour la recherche par facettes</target>
 			</trans-unit>
 			<trans-unit id="catalog-suggest.target" xml:space="preserve">
 				<source>Page with suggestions for search filter</source>
@@ -96,7 +96,7 @@
 			</trans-unit>
 			<trans-unit id="catalog-detail.prodid-default" xml:space="preserve">
 				<source>Default product ID if no parameter is available</source>
-				<target>ID de produit par défaut si aucun paramètre n'est disponible</target>
+				<target>ID de produit par défaut si aucun paramètre n&apos;est disponible</target>
 			</trans-unit>
 			<trans-unit id="catalog-detail.prodcode-default" xml:space="preserve">
 				<source>Default SKU if no parameter is available</source>
@@ -132,7 +132,7 @@
 			</trans-unit>
 			<trans-unit id="checkout-standard-summary-option-terms-cancel.target" xml:space="preserve">
 				<source>Cancellation policy page</source>
-				<target>Page de la politique d'annulation</target>
+				<target>Page de la politique d&apos;annulation</target>
 			</trans-unit>
 			<trans-unit id="checkout-confirm.target" xml:space="preserve">
 				<source>Confirmation page</source>
@@ -144,7 +144,7 @@
 			</trans-unit>
 			<trans-unit id="supplier-detail.supid-default" xml:space="preserve">
 				<source>Default supplier ID if no parameter is available</source>
-				<target>ID fournisseur par défaut si aucun paramètre n'est disponible</target>
+				<target>ID fournisseur par défaut si aucun paramètre n&apos;est disponible</target>
 			</trans-unit>
 			<trans-unit id="supplier-detail.target" xml:space="preserve">
 				<source>Supplier detail page</source>
