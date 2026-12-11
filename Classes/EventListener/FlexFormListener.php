@@ -43,7 +43,7 @@ class FlexFormListener
         }
 
         // Only settings are used by the Aimeos plugins, persistence and view must not be changed
-        $event->setFlexFormConfiguration(['settings' => $this->filter($settings)]);
+        $event->setFlexFormConfiguration(['settings' => self::filter($settings)]);
     }
 
 
@@ -53,7 +53,7 @@ class FlexFormListener
      * @param array $settings Multi-dimensional associative list of settings
      * @return array Filtered settings
      */
-    protected function filter(array $settings) : array
+    public static function filter(array $settings) : array
     {
         $result = [];
 
