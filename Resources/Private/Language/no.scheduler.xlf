@@ -66,11 +66,11 @@
 			</trans-unit>
 			<trans-unit id="email.error.site-baseurl.invalid" xml:space="preserve">
 				<source>The web site URL is invalid. Use a URL including the protocol and the domain like &quot;https://aimeos.org/&quot;</source>
-				<target>URL'en er ugyldig. Bruk er URL som inkluderer protokoll og domene, ssom for eksempel &quot;https://aimeos.org/&quot;</target>
+				<target>URL&apos;en er ugyldig. Bruk er URL som inkluderer protokoll og domene, ssom for eksempel &quot;https://aimeos.org/&quot;</target>
 			</trans-unit>
 			<trans-unit id="email.error.content-baseurl.invalid" xml:space="preserve">
 				<source>The base URL to the product images is invalid. Use a base URL including the protocol and the domain like &quot;https://aimeos.org/uploads/tx_aimeos&quot;</source>
-				<target>Base-URL'en til produktbildene er ugyldig. Bruk en base-URL som inkluderer protokoll og domene som for eksempel &quot;https://aimeos.org/uploads/tx_aimeos&quot;</target>
+				<target>Base-URL&apos;en til produktbildene er ugyldig. Bruk en base-URL som inkluderer protokoll og domene som for eksempel &quot;https://aimeos.org/uploads/tx_aimeos&quot;</target>
 			</trans-unit>
 			<trans-unit id="email.label.from-name" xml:space="preserve">
 				<source>Sender name</source>

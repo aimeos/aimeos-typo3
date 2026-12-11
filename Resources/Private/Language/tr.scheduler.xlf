@@ -68,7 +68,7 @@
 			</trans-unit>
 			<trans-unit id="email.error.site-baseurl.invalid" xml:space="preserve">
 				<source>The web site URL is invalid. Use a URL including the protocol and the domain like &quot;https://aimeos.org/&quot;</source>
-				<target>Web site URL'si geçersiz. &quot;https://aimeos.org/&quot; gibi protokol ve domain içeren bir URL kullanın.</target>
+				<target>Web site URL&apos;si geçersiz. &quot;https://aimeos.org/&quot; gibi protokol ve domain içeren bir URL kullanın.</target>
 			</trans-unit>
 			<trans-unit id="email.error.content-baseurl.invalid" xml:space="preserve">
 				<source>The base URL to the product images is invalid. Use a base URL including the protocol and the domain like &quot;https://aimeos.org/uploads/tx_aimeos&quot;</source>
@@ -104,7 +104,7 @@
 			</trans-unit>
 			<trans-unit id="email.label.content-baseurl" xml:space="preserve">
 				<source>Base URL to the product images (e.g. https://localhost/uploads/tx_aimeos/)</source>
-				<target>Ürün resimlerinin taban URL'si (Ör. https://localhost/uploads/tx_aimeos/)</target>
+				<target>Ürün resimlerinin taban URL&apos;si (Ör. https://localhost/uploads/tx_aimeos/)</target>
 			</trans-unit>
 			<trans-unit id="email.label.template-baseurl" xml:space="preserve">
 				<source>Absolute path or path relative from TYPO3 root to the CSS files of the theme directory</source>

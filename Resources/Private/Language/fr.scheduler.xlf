@@ -40,47 +40,47 @@
 			</trans-unit>
 			<trans-unit id="email.description" xml:space="preserve">
 				<source>Specialized task for sending the e-mails</source>
-				<target>Tâche spécialisée pour l'envoi des e-mails</target>
+				<target>Tâche spécialisée pour l&apos;envoi des e-mails</target>
 			</trans-unit>
 			<trans-unit id="email.error.from-email.invalid" xml:space="preserve">
 				<source>The sender e-mail address is invalid or none was entered</source>
-				<target>L'adresse e-mail de l'expéditeur est invalide ou aucune n'a été entrée</target>
+				<target>L&apos;adresse e-mail de l&apos;expéditeur est invalide ou aucune n&apos;a été entrée</target>
 			</trans-unit>
 			<trans-unit id="email.error.reply-email.invalid" xml:space="preserve">
 				<source>The reply e-mail address is invalid</source>
-				<target>L'adresse mail de réponse est invalide</target>
+				<target>L&apos;adresse mail de réponse est invalide</target>
 			</trans-unit>
 			<trans-unit id="email.error.page-catalog.invalid" xml:space="preserve">
 				<source>The page ID of the product catalog page is invalid</source>
-				<target>L'identifiant de la page du catalogue de produits n'est pas valide.</target>
+				<target>L&apos;identifiant de la page du catalogue de produits n&apos;est pas valide.</target>
 			</trans-unit>
 			<trans-unit id="email.error.page-detail.invalid" xml:space="preserve">
 				<source>The page ID of the product detail page is invalid</source>
-				<target>L'ID de la page de détail du produit n'est pas valide</target>
+				<target>L&apos;ID de la page de détail du produit n&apos;est pas valide</target>
 			</trans-unit>
 			<trans-unit id="email.error.page-login.invalid" xml:space="preserve">
 				<source>The page ID of the account login page is invalid</source>
-				<target>L'ID de la page de connexion au compte est invalide</target>
+				<target>L&apos;ID de la page de connexion au compte est invalide</target>
 			</trans-unit>
 			<trans-unit id="email.error.page-download.invalid" xml:space="preserve">
 				<source>The page ID of the account download page is invalid</source>
-				<target>L'ID de la page de téléchargement du compte est invalide.</target>
+				<target>L&apos;ID de la page de téléchargement du compte est invalide.</target>
 			</trans-unit>
 			<trans-unit id="email.error.site-baseurl.invalid" xml:space="preserve">
 				<source>The web site URL is invalid. Use a URL including the protocol and the domain like &quot;https://aimeos.org/&quot;</source>
-				<target>L'URL du site Web n'est pas valide. Utilisez une URL comprenant le protocole et le domaine tel que &quot;https://aimeos.org/&quot;</target>
+				<target>L&apos;URL du site Web n&apos;est pas valide. Utilisez une URL comprenant le protocole et le domaine tel que &quot;https://aimeos.org/&quot;</target>
 			</trans-unit>
 			<trans-unit id="email.error.content-baseurl.invalid" xml:space="preserve">
 				<source>The base URL to the product images is invalid. Use a base URL including the protocol and the domain like &quot;https://aimeos.org/uploads/tx_aimeos&quot;</source>
-				<target>L'URL de base des images du produit n'est pas valide. Utilisez une URL de base comprenant le protocole et le domaine, par exemple &quot;https://aimeos.org/uploads/tx_aimeos&quot;.</target>
+				<target>L&apos;URL de base des images du produit n&apos;est pas valide. Utilisez une URL de base comprenant le protocole et le domaine, par exemple &quot;https://aimeos.org/uploads/tx_aimeos&quot;.</target>
 			</trans-unit>
 			<trans-unit id="email.label.from-name" xml:space="preserve">
 				<source>Sender name</source>
-				<target>Nom de l'expéditeur</target>
+				<target>Nom de l&apos;expéditeur</target>
 			</trans-unit>
 			<trans-unit id="email.label.from-email" xml:space="preserve">
 				<source>Sender e-mail</source>
-				<target>Email de l'expéditeur</target>
+				<target>Email de l&apos;expéditeur</target>
 			</trans-unit>
 			<trans-unit id="email.label.reply-email" xml:space="preserve">
 				<source>Reply e-mail</source>

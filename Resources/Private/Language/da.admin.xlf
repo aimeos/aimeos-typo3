@@ -17,7 +17,7 @@
 
 			<trans-unit id="beusers_site.title" xml:space="preserve">
 				<source>Aimeos shop site</source>
-				<target>Aimeos' butiksside</target>
+				<target>Aimeos&apos; butiksside</target>
 			</trans-unit>
 
 			<trans-unit id="aimeos_catalog-home.title" xml:space="preserve">
