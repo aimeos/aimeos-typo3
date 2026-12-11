@@ -175,6 +175,32 @@ abstract class AbstractController
 
 
     /**
+     * Restricts the plugin settings overwritten by flexform values to the configuration allowed for editors
+     *
+     * @param array $settings Multi-dimensional associative list of TypoScript and flexform settings
+     * @return array TypoScript settings with the allowed flexform settings merged in
+     */
+    protected function restrictSettings(array $settings) : array
+    {
+        if (isset($settings['typo3']['tsconfig'])) {
+            $settings = array_replace_recursive($settings, Base::parseTS((string) $settings['typo3']['tsconfig']));
+        }
+
+        $type = \TYPO3\CMS\Extbase\Configuration\ConfigurationManagerInterface::CONFIGURATION_TYPE_FULL_TYPOSCRIPT;
+        $plugin = 'tx_aimeos_' . strtolower((string) $this->request->getPluginName()) . '.';
+        $setup = $this->configurationManager->getConfiguration($type)['plugin.'] ?? [];
+        $service = \TYPO3\CMS\Core\Utility\GeneralUtility::makeInstance(\TYPO3\CMS\Core\TypoScript\TypoScriptService::class);
+
+        $tsSettings = array_replace_recursive(
+            $service->convertTypoScriptArrayToPlainArray($setup['tx_aimeos.']['settings.'] ?? []),
+            $service->convertTypoScriptArrayToPlainArray($setup[$plugin]['settings.'] ?? [])
+        );
+
+        return array_replace_recursive($tsSettings, \Aimeos\Aimeos\EventListener\FlexFormListener::filter($settings));
+    }
+
+
+    /**
      * Initializes the object before the real action is called.
      */
     protected function initializeAction() : void
@@ -183,5 +209,12 @@ abstract class AbstractController
 
         $ce = $this->request->getAttribute('currentContentObject');
         $this->ceUid = $ce->data['uid'] ?? null;
+
+        // TYPO3 12 doesn't support the BeforeFlexFormConfigurationOverrideEvent
+        if (!empty($ce->data['pi_flexform'])
+            && !class_exists(\TYPO3\CMS\Extbase\Event\Configuration\BeforeFlexFormConfigurationOverrideEvent::class)
+        ) {
+            $this->settings = $this->restrictSettings((array) $this->settings);
+        }
     }
 }
