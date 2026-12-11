@@ -218,7 +218,7 @@
 			</trans-unit>
 			<trans-unit id="aimeos_basket-small.description" xml:space="preserve">
 				<source>Small basket for all content pages</source>
-				<target>Klein mandje voor alle inhoudspagina's</target>
+				<target>Klein mandje voor alle inhoudspagina&apos;s</target>
 			</trans-unit>
 			<trans-unit id="aimeos_basket-related.title" xml:space="preserve">
 				<source>Related products</source>

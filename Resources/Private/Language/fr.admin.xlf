@@ -22,11 +22,11 @@
 
 			<trans-unit id="aimeos_catalog-home.title" xml:space="preserve">
 				<source>Shop home page</source>
-				<target>Page d'accueil du magasin</target>
+				<target>Page d&apos;accueil du magasin</target>
 			</trans-unit>
 			<trans-unit id="aimeos_catalog-home.description" xml:space="preserve">
 				<source>Home page component displaying category images and promoted products</source>
-				<target>Composant de la page d'accueil affichant des images de catégories et des produits en promotion</target>
+				<target>Composant de la page d&apos;accueil affichant des images de catégories et des produits en promotion</target>
 			</trans-unit>
 			<trans-unit id="aimeos_catalog-list.title" xml:space="preserve">
 				<source>Product list view</source>
@@ -78,7 +78,7 @@
 			</trans-unit>
 			<trans-unit id="aimeos_catalog-attribute.title" xml:space="preserve">
 				<source>Attribute filter</source>
-				<target>Filtre d'attributs</target>
+				<target>Filtre d&apos;attributs</target>
 			</trans-unit>
 			<trans-unit id="aimeos_catalog-attribute.description" xml:space="preserve">
 				<source>Facetted search for product attributes</source>
@@ -114,7 +114,7 @@
 			</trans-unit>
 			<trans-unit id="aimeos_catalog-stage.description" xml:space="preserve">
 				<source>Breadcrumb and product navigation</source>
-				<target>Fil d'Ariane et navigation par produit</target>
+				<target>Fil d&apos;Ariane et navigation par produit</target>
 			</trans-unit>
 			<trans-unit id="aimeos_catalog-session.title" xml:space="preserve">
 				<source>Session content</source>
@@ -122,7 +122,7 @@
 			</trans-unit>
 			<trans-unit id="aimeos_catalog-session.description" xml:space="preserve">
 				<source>User related session for pinned and last seen products</source>
-				<target>Session liée à l'utilisateur pour les produits épinglés et les derniers produits vus</target>
+				<target>Session liée à l&apos;utilisateur pour les produits épinglés et les derniers produits vus</target>
 			</trans-unit>
 			<trans-unit id="aimeos_catalog-stock.title" xml:space="preserve">
 				<source>Product stock levels</source>
@@ -146,7 +146,7 @@
 			</trans-unit>
 			<trans-unit id="aimeos_account-basket.description" xml:space="preserve">
 				<source>List of saved baskets by the user</source>
-				<target>Liste des paniers sauvegardés par l'utilisateur</target>
+				<target>Liste des paniers sauvegardés par l&apos;utilisateur</target>
 			</trans-unit>
 			<trans-unit id="aimeos_account-history.title" xml:space="preserve">
 				<source>Order history</source>
@@ -154,7 +154,7 @@
 			</trans-unit>
 			<trans-unit id="aimeos_account-history.description" xml:space="preserve">
 				<source>List of orders created by the user</source>
-				<target>Liste des commandes créées par l'utilisateur</target>
+				<target>Liste des commandes créées par l&apos;utilisateur</target>
 			</trans-unit>
 			<trans-unit id="aimeos_account-subscription.title" xml:space="preserve">
 				<source>User subscriptions</source>
@@ -162,11 +162,11 @@
 			</trans-unit>
 			<trans-unit id="aimeos_account-subscription.description" xml:space="preserve">
 				<source>List of subscriptions created by the user</source>
-				<target>Liste des abonnements créés par l'utilisateur</target>
+				<target>Liste des abonnements créés par l&apos;utilisateur</target>
 			</trans-unit>
 			<trans-unit id="aimeos_account-review.title" xml:space="preserve">
 				<source>Review products</source>
-				<target>Produits d'examen</target>
+				<target>Produits d&apos;examen</target>
 			</trans-unit>
 			<trans-unit id="aimeos_account-review.description" xml:space="preserve">
 				<source>List of products for review by the customer</source>
@@ -186,15 +186,15 @@
 			</trans-unit>
 			<trans-unit id="aimeos_account-watch.description" xml:space="preserve">
 				<source>List of watched products by the user</source>
-				<target>Liste des produits observés par l'utilisateur</target>
+				<target>Liste des produits observés par l&apos;utilisateur</target>
 			</trans-unit>
 			<trans-unit id="aimeos_account-profile.title" xml:space="preserve">
 				<source>User profile</source>
-				<target>Profil de l'utilisateur</target>
+				<target>Profil de l&apos;utilisateur</target>
 			</trans-unit>
 			<trans-unit id="aimeos_account-profile.description" xml:space="preserve">
 				<source>Change profile data by the user</source>
-				<target>Modification des données de profil par l'utilisateur</target>
+				<target>Modification des données de profil par l&apos;utilisateur</target>
 			</trans-unit>
 			<trans-unit id="aimeos_account-download.title" xml:space="preserve">
 				<source>Product download</source>
@@ -206,11 +206,11 @@
 			</trans-unit>
 			<trans-unit id="aimeos_basket-standard.title" xml:space="preserve">
 				<source>Shopping cart</source>
-				<target>Panier d'achat</target>
+				<target>Panier d&apos;achat</target>
 			</trans-unit>
 			<trans-unit id="aimeos_basket-standard.description" xml:space="preserve">
 				<source>Full-featured shopping cart</source>
-				<target>Panier d'achat complet</target>
+				<target>Panier d&apos;achat complet</target>
 			</trans-unit>
 			<trans-unit id="aimeos_basket-small.title" xml:space="preserve">
 				<source>Small basket</source>
@@ -242,7 +242,7 @@
 			</trans-unit>
 			<trans-unit id="aimeos_checkout-standard.description" xml:space="preserve">
 				<source>Checkout forms to collect user and order data</source>
-				<target>Formulaires de paiement pour collecter les données relatives à l'utilisateur et à la commande</target>
+				<target>Formulaires de paiement pour collecter les données relatives à l&apos;utilisateur et à la commande</target>
 			</trans-unit>
 			<trans-unit id="aimeos_checkout-confirm.title" xml:space="preserve">
 				<source>Checkout confirmation</source>
@@ -266,7 +266,7 @@
 			</trans-unit>
 			<trans-unit id="aimeos_jsonapi.description" xml:space="preserve">
 				<source>Endpoint for the Aimeos HTTP REST API in JSON format</source>
-				<target>Point de terminaison de l'API HTTP REST d'Aimeos au format JSON</target>
+				<target>Point de terminaison de l&apos;API HTTP REST d&apos;Aimeos au format JSON</target>
 			</trans-unit>
 			<trans-unit id="aimeos_supplier-detail.title" xml:space="preserve">
 				<source>Supplier detail view</source>
